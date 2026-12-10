@@ -83,6 +83,18 @@
       ]
     },
     {
+      "aaguid": "c6d7e8f9-a0b1-4c2d-8e3f-4a5b6c7d8e9f",
+      "description": "GoTrust Idem Card",
+      "vendor_guess": "gotrust",
+      "fido_status": "FIDO_CERTIFIED_L2",
+      "fido_cert_number": "FA001202600054",
+      "versions": [
+        "FIDO_2_0",
+        "FIDO_2_1",
+        "FIDO_2_1_PRE"
+      ]
+    },
+    {
       "aaguid": "3b1adb99-0dfe-46fd-90b8-7f7614a4de2a",
       "description": "GoTrust Idem Key",
       "vendor_guess": "gotrust",
