@@ -86,7 +86,7 @@
       "module_name": "Digipass GO7",
       "vendor": "OneSpan",
       "standard": "FIPS 140-3",
-      "status_or_date": "Review (11/3/2026)",
+      "status_or_date": "Comment Resolution - Lab (12/8/2026)",
       "source_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list"
     },
     {
@@ -118,7 +118,7 @@
       "module_name": "IDPrime930C/3930C",
       "vendor": "THALES",
       "standard": "FIPS 140-3",
-      "status_or_date": "Comment Resolution - Lab (11/19/2026)",
+      "status_or_date": "Comment Resolution - CMVP (12/7/2026)",
       "source_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list"
     },
     {
@@ -126,7 +126,7 @@
       "module_name": "IDPrime930C/3930C FIDO2.1",
       "vendor": "THALES",
       "standard": "FIPS 140-3",
-      "status_or_date": "Comment Resolution - Lab (11/30/2026)",
+      "status_or_date": "Comment Resolution - CMVP (12/7/2026)",
       "source_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list"
     },
     {

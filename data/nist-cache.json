@@ -1171,7 +1171,7 @@
       "caveat": "When installed, initialized and configured as specified in Section 11 of the Security Policy.",
       "detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/4679",
       "security_policy_pdf_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4679.pdf",
-      "cached_at": "2026-11-24T18:15:34Z"
+      "cached_at": "2026-12-10T18:04:38Z"
     },
     "4680": {
       "cert_number": "4680",
@@ -1217,7 +1217,7 @@
       "caveat": "Interim validation",
       "detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/4772",
       "security_policy_pdf_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4772.pdf",
-      "cached_at": "2026-11-24T18:15:34Z"
+      "cached_at": "2026-12-10T18:04:38Z"
     },
     "4827": {
       "cert_number": "4827",
@@ -1240,7 +1240,7 @@
       "caveat": "When installed, initialized and configured as specified in Section 11 of the Security Policy",
       "detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/4827",
       "security_policy_pdf_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4827.pdf",
-      "cached_at": "2026-11-24T18:15:34Z"
+      "cached_at": "2026-12-10T18:04:38Z"
     },
     "4852": {
       "cert_number": "4852",
@@ -1263,7 +1263,7 @@
       "caveat": "None",
       "detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/4852",
       "security_policy_pdf_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp4852.pdf",
-      "cached_at": "2026-11-24T18:15:34Z"
+      "cached_at": "2026-12-10T18:04:38Z"
     },
     "5024": {
       "cert_number": "5024",
@@ -1286,7 +1286,7 @@
       "caveat": "None",
       "detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5024",
       "security_policy_pdf_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5024.pdf",
-      "cached_at": "2026-11-24T18:15:34Z"
+      "cached_at": "2026-12-10T18:04:38Z"
     },
     "5027": {
       "cert_number": "5027",
@@ -1309,7 +1309,7 @@
       "caveat": "None",
       "detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5027",
       "security_policy_pdf_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5027.pdf",
-      "cached_at": "2026-11-24T18:15:34Z"
+      "cached_at": "2026-12-10T18:04:38Z"
     },
     "5028": {
       "cert_number": "5028",
@@ -1332,7 +1332,7 @@
       "caveat": "None",
       "detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5028",
       "security_policy_pdf_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5028.pdf",
-      "cached_at": "2026-11-24T18:15:34Z"
+      "cached_at": "2026-12-10T18:04:38Z"
     },
     "5048": {
       "cert_number": "5048",
@@ -1355,7 +1355,7 @@
       "caveat": "When installed, initialized and configured as specified in Section 11 of the Security Policy.",
       "detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5048",
       "security_policy_pdf_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5048.pdf",
-      "cached_at": "2026-11-24T18:15:34Z"
+      "cached_at": "2026-12-10T18:04:38Z"
     },
     "5074": {
       "cert_number": "5074",
@@ -1378,7 +1378,7 @@
       "caveat": "None",
       "detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5074",
       "security_policy_pdf_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5074.pdf",
-      "cached_at": "2026-11-24T18:15:34Z"
+      "cached_at": "2026-12-10T18:04:38Z"
     },
     "5087": {
       "cert_number": "5087",
@@ -1401,7 +1401,7 @@
       "caveat": "None",
       "detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5087",
       "security_policy_pdf_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5087.pdf",
-      "cached_at": "2026-11-24T18:15:34Z"
+      "cached_at": "2026-12-10T18:04:38Z"
     },
     "5151": {
       "cert_number": "5151",
@@ -1424,7 +1424,7 @@
       "caveat": "The module generates SSPs (e.g., keys) whose strengths are modified by available entropy, No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs",
       "detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5151",
       "security_policy_pdf_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5151.pdf",
-      "cached_at": "2026-11-24T18:15:34Z"
+      "cached_at": "2026-12-10T18:04:38Z"
     },
     "5166": {
       "cert_number": "5166",
@@ -1447,7 +1447,7 @@
       "caveat": "When operated in approved mode.",
       "detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5166",
       "security_policy_pdf_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5166.pdf",
-      "cached_at": "2026-11-24T18:15:34Z"
+      "cached_at": "2026-12-10T18:04:38Z"
     },
     "5255": {
       "cert_number": "5255",
@@ -1470,7 +1470,7 @@
       "caveat": "The module generates SSPs (e.g., keys) whose strengths are modified by available entropy, No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs",
       "detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5255",
       "security_policy_pdf_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5255.pdf",
-      "cached_at": "2026-11-24T18:15:34Z"
+      "cached_at": "2026-12-10T18:04:38Z"
     },
     "5280": {
       "cert_number": "5280",
@@ -1493,7 +1493,7 @@
       "caveat": "When installed, initialized and configured as specified in Section 11.1 of the Security Policy. No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs.",
       "detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5280",
       "security_policy_pdf_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5280.pdf",
-      "cached_at": "2026-11-24T18:15:34Z"
+      "cached_at": "2026-12-10T18:04:38Z"
     },
     "5291": {
       "cert_number": "5291",
@@ -1516,7 +1516,7 @@
       "caveat": "When operated in approved mode; When installed, initialized and configured as specified in Section 11.1 of the Security Policy; No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs.",
       "detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5291",
       "security_policy_pdf_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5291.pdf",
-      "cached_at": "2026-11-24T18:15:34Z"
+      "cached_at": "2026-12-10T18:04:38Z"
     },
     "5360": {
       "cert_number": "5360",
@@ -1539,7 +1539,7 @@
       "caveat": "No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs.",
       "detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5360",
       "security_policy_pdf_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5360.pdf",
-      "cached_at": "2026-11-24T18:15:34Z"
+      "cached_at": "2026-12-10T18:04:38Z"
     },
     "5377": {
       "cert_number": "5377",
@@ -1562,7 +1562,7 @@
       "caveat": "No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs.",
       "detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5377",
       "security_policy_pdf_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5377.pdf",
-      "cached_at": "2026-11-24T18:15:34Z"
+      "cached_at": "2026-12-10T18:04:38Z"
     },
     "5390": {
       "cert_number": "5390",
@@ -1585,7 +1585,7 @@
       "caveat": "No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs.",
       "detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5390",
       "security_policy_pdf_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5390.pdf",
-      "cached_at": "2026-12-04T04:12:38Z"
+      "cached_at": "2026-12-10T18:04:38Z"
     },
     "5432": {
       "cert_number": "5432",
@@ -1608,7 +1608,7 @@
       "caveat": "When installed, initialized and configured as specified in Section 11 of the Security Policy",
       "detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5432",
       "security_policy_pdf_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5432.pdf",
-      "cached_at": "2026-11-24T18:15:34Z"
+      "cached_at": "2026-12-10T18:04:38Z"
     },
     "5437": {
       "cert_number": "5437",
@@ -1631,7 +1631,7 @@
       "caveat": "None",
       "detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5437",
       "security_policy_pdf_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5437.pdf",
-      "cached_at": "2026-11-24T18:15:34Z"
+      "cached_at": "2026-12-10T18:04:38Z"
     },
     "5532": {
       "cert_number": "5532",
@@ -1654,7 +1654,7 @@
       "caveat": "None",
       "detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5532",
       "security_policy_pdf_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5532.pdf",
-      "cached_at": "2026-12-04T04:12:38Z"
+      "cached_at": "2026-12-10T18:04:38Z"
     },
     "5568": {
       "cert_number": "5568",
@@ -1677,7 +1677,7 @@
       "caveat": "When installed, initialized and configured as specified in Section 11 of the Security Policy; No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs",
       "detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5568",
       "security_policy_pdf_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5568.pdf",
-      "cached_at": "2026-11-24T18:15:34Z"
+      "cached_at": "2026-12-10T18:04:38Z"
     },
     "5597": {
       "cert_number": "5597",
@@ -1700,7 +1700,7 @@
       "caveat": "No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs",
       "detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5597",
       "security_policy_pdf_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5597.pdf",
-      "cached_at": "2026-11-24T18:15:34Z"
+      "cached_at": "2026-12-10T18:04:38Z"
     }
   }
 }
