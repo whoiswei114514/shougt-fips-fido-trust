@@ -1585,7 +1585,7 @@
       "caveat": "No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs.",
       "detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5390",
       "security_policy_pdf_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5390.pdf",
-      "cached_at": "2026-12-10T18:04:38Z"
+      "cached_at": "2026-12-14T19:06:54Z"
     },
     "5432": {
       "cert_number": "5432",
@@ -1654,7 +1654,7 @@
       "caveat": "None",
       "detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5532",
       "security_policy_pdf_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5532.pdf",
-      "cached_at": "2026-12-10T18:04:38Z"
+      "cached_at": "2026-12-14T19:06:54Z"
     },
     "5568": {
       "cert_number": "5568",
@@ -1701,6 +1701,52 @@
       "detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5597",
       "security_policy_pdf_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5597.pdf",
       "cached_at": "2026-12-10T18:04:38Z"
+    },
+    "5616": {
+      "cert_number": "5616",
+      "standard": "FIPS 140-3",
+      "fips_revision": "3",
+      "status": "Active",
+      "historical_reason": "",
+      "overall_level": 2,
+      "physical_security_level": 3,
+      "validation_date": "2026-12-11",
+      "sunset_date": "2031-12-10",
+      "sunset_iso": "2031-12-10T23:59:59Z",
+      "module_type": "Hardware",
+      "embodiment": "SingleChip",
+      "hardware_versions": "",
+      "firmware_versions": "",
+      "vendor": "IDEMIA",
+      "module_name": "IDEMIA FIDO 213",
+      "description": "IDEMIA FIDO 213 cryptographic module conformant to Client to Authenticator Protocol (CTAP) v2.1 and Global Platform specifications for the secure management of applets.",
+      "caveat": "None",
+      "detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5616",
+      "security_policy_pdf_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5616.pdf",
+      "cached_at": "2026-12-14T19:06:54Z"
+    },
+    "5620": {
+      "cert_number": "5620",
+      "standard": "FIPS 140-3",
+      "fips_revision": "3",
+      "status": "Active",
+      "historical_reason": "",
+      "overall_level": 3,
+      "physical_security_level": 3,
+      "validation_date": "2026-12-14",
+      "sunset_date": "2031-12-13",
+      "sunset_iso": "2031-12-13T23:59:59Z",
+      "module_type": "Hardware",
+      "embodiment": "SingleChip",
+      "hardware_versions": "",
+      "firmware_versions": "",
+      "vendor": "THALES",
+      "module_name": "IDPrime930C/3930C",
+      "description": "The module is available in both 'contact' or 'contact and contactless' variants implementing the Global Platform operational environment, with Card Manager and IDPrime (IAS Classic V5.1) Applet. The IDPrime Applet (linked to the MSPNP Applet V1.2) serves as a Java-based solution for integrating smart cards into PKI systems, for identity management and corporate security applications. It supports secure storage of cardholder data, sensitive information, and compliance with digital signature regulations. The MSPNP Applet, which operates in tandem with the IDPrime Applet, enables GUID tag reading as specified by the Microsoft Mini Driver framework. Notably, the MSPNP Applet does not incorporate security functions.",
+      "caveat": "No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs",
+      "detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5620",
+      "security_policy_pdf_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5620.pdf",
+      "cached_at": "2026-12-14T19:06:54Z"
     }
   }
 }

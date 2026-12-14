@@ -582,6 +582,26 @@
   ],
   "nist_fido_without_mds_aaguid": [
     {
+      "cert_number": "5620",
+      "vendor": "THALES",
+      "module_name": "IDPrime930C/3930C",
+      "standard": "FIPS 140-3",
+      "status": "Active",
+      "overall_level": 3,
+      "sunset_date": "2031-12-13",
+      "detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5620"
+    },
+    {
+      "cert_number": "5616",
+      "vendor": "IDEMIA",
+      "module_name": "IDEMIA FIDO 213",
+      "standard": "FIPS 140-3",
+      "status": "Active",
+      "overall_level": 2,
+      "sunset_date": "2031-12-10",
+      "detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5616"
+    },
+    {
       "cert_number": "5437",
       "vendor": "Chunghwa Telecom Co., Ltd.",
       "module_name": "HiCOS PKI Applet V4 on IDEMIA ID-One Cosmo X",
