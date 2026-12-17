@@ -108,10 +108,10 @@
         "validation_scope": "direct_module",
         "in_process_entry": {
           "list_type": "MIP",
-          "module_name": "IDPrime930C/3930C",
+          "module_name": "IDPrime930C/3930C FIDO2.1",
           "vendor": "THALES",
           "standard": "FIPS 140-3",
-          "status_or_date": "Finalization (12/11/2026)",
+          "status_or_date": "Comment Resolution - CMVP (12/15/2026)",
           "source_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list"
         },
         "validation_date": "2023-05-09",
@@ -191,10 +191,10 @@
         "validation_scope": "direct_module",
         "in_process_entry": {
           "list_type": "MIP",
-          "module_name": "IDPrime930C/3930C",
+          "module_name": "IDPrime930C/3930C FIDO2.1",
           "vendor": "THALES",
           "standard": "FIPS 140-3",
-          "status_or_date": "Finalization (12/11/2026)",
+          "status_or_date": "Comment Resolution - CMVP (12/15/2026)",
           "source_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list"
         },
         "validation_date": "2023-05-09",
@@ -275,14 +275,7 @@
         "status": "Active",
         "historical_reason": "",
         "validation_scope": "direct_module",
-        "in_process_entry": {
-          "list_type": "MIP",
-          "module_name": "IDPrime PIV 4.1 FIDO 2.1 on IDcore 3230",
-          "vendor": "Thales",
-          "standard": "FIPS 140-3",
-          "status_or_date": "Finalization (12/11/2026)",
-          "source_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list"
-        },
+        "in_process_entry": null,
         "validation_date": "2026-10-13",
         "sunset_date": "2031-09-27",
         "sunset_iso": "2031-09-27T23:59:59Z",
@@ -3283,10 +3276,10 @@
         "validation_scope": "direct_module",
         "in_process_entry": {
           "list_type": "MIP",
-          "module_name": "IDPrime930C/3930C",
+          "module_name": "IDPrime930C/3930C FIDO2.1",
           "vendor": "THALES",
           "standard": "FIPS 140-3",
-          "status_or_date": "Finalization (12/11/2026)",
+          "status_or_date": "Comment Resolution - CMVP (12/15/2026)",
           "source_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list"
         },
         "validation_date": "2026-10-13",
