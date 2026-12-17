@@ -1,5 +1,5 @@
 {
-  "count": 17,
+  "count": 15,
   "entries": [
     {
       "list_type": "IUT",
@@ -78,7 +78,7 @@
       "module_name": "OTP Token",
       "vendor": "FEITIAN Technologies Co., Ltd.",
       "standard": "FIPS 140-3",
-      "status_or_date": "Review (10/6/2026)",
+      "status_or_date": "Comment Resolution - CMVP (12/15/2026)",
       "source_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list"
     },
     {
@@ -86,7 +86,7 @@
       "module_name": "Digipass GO7",
       "vendor": "OneSpan",
       "standard": "FIPS 140-3",
-      "status_or_date": "Comment Resolution - Lab (12/8/2026)",
+      "status_or_date": "Comment Resolution - CMVP (12/16/2026)",
       "source_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list"
     },
     {
@@ -107,26 +107,10 @@
     },
     {
       "list_type": "MIP",
-      "module_name": "IDPrime PIV 4.1 FIDO 2.1 on IDcore 3230",
-      "vendor": "Thales",
-      "standard": "FIPS 140-3",
-      "status_or_date": "Finalization (12/11/2026)",
-      "source_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list"
-    },
-    {
-      "list_type": "MIP",
-      "module_name": "IDPrime930C/3930C",
-      "vendor": "THALES",
-      "standard": "FIPS 140-3",
-      "status_or_date": "Finalization (12/11/2026)",
-      "source_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list"
-    },
-    {
-      "list_type": "MIP",
       "module_name": "IDPrime930C/3930C FIDO2.1",
       "vendor": "THALES",
       "standard": "FIPS 140-3",
-      "status_or_date": "Comment Resolution - Lab (12/10/2026)",
+      "status_or_date": "Comment Resolution - CMVP (12/15/2026)",
       "source_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list"
     },
     {

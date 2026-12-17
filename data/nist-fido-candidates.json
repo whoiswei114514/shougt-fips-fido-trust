@@ -1,6 +1,28 @@
 {
-  "count": 76,
+  "count": 77,
   "candidates": [
+    {
+      "cert_number": "5621",
+      "standard": "FIPS 140-3",
+      "fips_revision": "3",
+      "status": "Active",
+      "historical_reason": "",
+      "overall_level": 2,
+      "physical_security_level": 3,
+      "validation_date": "2026-12-14",
+      "sunset_date": "2031-12-13",
+      "sunset_iso": "2031-12-13T23:59:59Z",
+      "module_type": "Hardware",
+      "embodiment": "SingleChip",
+      "hardware_versions": "",
+      "firmware_versions": "",
+      "vendor": "Thales",
+      "module_name": "IDPrime PIV 4.1 FIDO 2.1 on IDcore 3230",
+      "description": "The IDPrime PIV 4.1 FIDO 2.1 on IDcore 3230 Platform is a single-chip \"contact\" or \"contact and contactless\" (aka as \"Dual\") module implementing the Global Platform operational environment, with Card Manager, PIV, PIV Admin, MoC Server (for Match-on-Card) and FIDO Applets.",
+      "caveat": "No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs",
+      "detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5621",
+      "security_policy_pdf_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5621.pdf"
+    },
     {
       "cert_number": "5620",
       "standard": "FIPS 140-3",
