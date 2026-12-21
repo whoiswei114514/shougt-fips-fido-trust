@@ -1,5 +1,5 @@
 {
-  "count": 15,
+  "count": 14,
   "entries": [
     {
       "list_type": "IUT",
@@ -75,14 +75,6 @@
     },
     {
       "list_type": "MIP",
-      "module_name": "OTP Token",
-      "vendor": "FEITIAN Technologies Co., Ltd.",
-      "standard": "FIPS 140-3",
-      "status_or_date": "Comment Resolution - CMVP (12/15/2026)",
-      "source_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list"
-    },
-    {
-      "list_type": "MIP",
       "module_name": "Digipass GO7",
       "vendor": "OneSpan",
       "standard": "FIPS 140-3",
@@ -110,7 +102,7 @@
       "module_name": "IDPrime930C/3930C FIDO2.1",
       "vendor": "THALES",
       "standard": "FIPS 140-3",
-      "status_or_date": "Comment Resolution - CMVP (12/15/2026)",
+      "status_or_date": "Finalization (12/18/2026)",
       "source_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list"
     },
     {

@@ -151,6 +151,18 @@
       ]
     },
     {
+      "aaguid": "9932fe83-20f3-4b8d-93bb-40efd932b0ad",
+      "description": "HID Crescendo 4000",
+      "vendor_guess": "hid",
+      "fido_status": "FIDO_CERTIFIED_L2",
+      "fido_cert_number": "FA001202600058",
+      "versions": [
+        "FIDO_2_0",
+        "FIDO_2_1",
+        "FIDO_2_3"
+      ]
+    },
+    {
       "aaguid": "aa79f476-ea00-417e-9628-1e8365123922",
       "description": "HID Crescendo 4000 FIDO",
       "vendor_guess": "hid",
@@ -212,6 +224,18 @@
       "versions": [
         "FIDO_2_0",
         "FIDO_2_1"
+      ]
+    },
+    {
+      "aaguid": "e4e55189-a28f-4573-9b6d-638718060e1b",
+      "description": "HID Crescendo Key V3",
+      "vendor_guess": "hid",
+      "fido_status": "FIDO_CERTIFIED_L2",
+      "fido_cert_number": "FA001202600057",
+      "versions": [
+        "FIDO_2_0",
+        "FIDO_2_1",
+        "FIDO_2_3"
       ]
     },
     {
@@ -385,6 +409,18 @@
       "versions": [
         "FIDO_2_0",
         "FIDO_2_1_PRE"
+      ]
+    },
+    {
+      "aaguid": "c6249300-12f3-6298-36c6-b7398671e3b7",
+      "description": "StarSign FIDO Card 2.3",
+      "vendor_guess": "",
+      "fido_status": "FIDO_CERTIFIED_L1",
+      "fido_cert_number": "FA001202600049",
+      "versions": [
+        "FIDO_2_0",
+        "FIDO_2_1",
+        "FIDO_2_3"
       ]
     },
     {

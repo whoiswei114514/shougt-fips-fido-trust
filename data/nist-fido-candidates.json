@@ -1,6 +1,28 @@
 {
-  "count": 77,
+  "count": 78,
   "candidates": [
+    {
+      "cert_number": "5623",
+      "standard": "FIPS 140-3",
+      "fips_revision": "3",
+      "status": "Active",
+      "historical_reason": "",
+      "overall_level": 1,
+      "physical_security_level": 1,
+      "validation_date": "2026-12-18",
+      "sunset_date": "2031-12-17",
+      "sunset_iso": "2031-12-17T23:59:59Z",
+      "module_type": "Hardware",
+      "embodiment": "MultiChipEmbed",
+      "hardware_versions": "",
+      "firmware_versions": "",
+      "vendor": "FEITIAN Technologies Co., Ltd.",
+      "module_name": "OTP Token",
+      "description": "The module generates one-time passwords for use as an authentication factor. By simply pressing the button, the module generates a secure event-based or time-based one-time password, ensuring proper identification and allowing only authorized access to critical applications and sensitive data.",
+      "caveat": "None",
+      "detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5623",
+      "security_policy_pdf_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5623.pdf"
+    },
     {
       "cert_number": "5621",
       "standard": "FIPS 140-3",
