@@ -618,6 +618,16 @@
   ],
   "nist_fido_without_mds_aaguid": [
     {
+      "cert_number": "5626",
+      "vendor": "THALES",
+      "module_name": "IDPrime930C/3930C FIDO2.1",
+      "standard": "FIPS 140-3",
+      "status": "Active",
+      "overall_level": 2,
+      "sunset_date": "2031-12-20",
+      "detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5626"
+    },
+    {
       "cert_number": "5621",
       "vendor": "Thales",
       "module_name": "IDPrime PIV 4.1 FIDO 2.1 on IDcore 3230",

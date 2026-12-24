@@ -1,5 +1,5 @@
 {
-  "count": 14,
+  "count": 13,
   "entries": [
     {
       "list_type": "IUT",
@@ -95,14 +95,6 @@
       "vendor": "Thales",
       "standard": "FIPS 140-3",
       "status_or_date": "Review (8/18/2026)",
-      "source_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list"
-    },
-    {
-      "list_type": "MIP",
-      "module_name": "IDPrime930C/3930C FIDO2.1",
-      "vendor": "THALES",
-      "standard": "FIPS 140-3",
-      "status_or_date": "Finalization (12/18/2026)",
       "source_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list"
     },
     {

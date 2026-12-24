@@ -1585,7 +1585,7 @@
       "caveat": "No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs.",
       "detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5390",
       "security_policy_pdf_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5390.pdf",
-      "cached_at": "2026-12-21T10:29:00Z"
+      "cached_at": "2026-12-24T10:16:53Z"
     },
     "5432": {
       "cert_number": "5432",
@@ -1654,7 +1654,7 @@
       "caveat": "None",
       "detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5532",
       "security_policy_pdf_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5532.pdf",
-      "cached_at": "2026-12-21T10:29:00Z"
+      "cached_at": "2026-12-24T10:16:53Z"
     },
     "5568": {
       "cert_number": "5568",
@@ -1793,6 +1793,29 @@
       "detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5623",
       "security_policy_pdf_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5623.pdf",
       "cached_at": "2026-12-21T10:29:00Z"
+    },
+    "5626": {
+      "cert_number": "5626",
+      "standard": "FIPS 140-3",
+      "fips_revision": "3",
+      "status": "Active",
+      "historical_reason": "",
+      "overall_level": 2,
+      "physical_security_level": 3,
+      "validation_date": "2026-12-21",
+      "sunset_date": "2031-12-20",
+      "sunset_iso": "2031-12-20T23:59:59Z",
+      "module_type": "Hardware",
+      "embodiment": "SingleChip",
+      "hardware_versions": "",
+      "firmware_versions": "",
+      "vendor": "THALES",
+      "module_name": "IDPrime930C/3930C FIDO2.1",
+      "description": "The module is available in both 'contact' or 'contact and contactless' variants implementing the Global Platform operational environment, with Card Manager, IDPrime (IAS Classic V5.1), and FIDO Applets. The IDPrime Applet (linked to the MSPNP Applet V1.2) serves as a Java-based solution for integrating smart cards into PKI systems, for identity management and corporate security applications. It supports secure storage of cardholder data, sensitive information, and compliance with digital signature regulations. The MSPNP Applet, which operates in tandem with the IDPrime Applet, enables GUID tag reading as specified by the Microsoft Mini Driver framework. Notably, the MSPNP Applet does not incorporate security functions. The FIDO Applet (V2.1) functions as a Java-based authenticator, aligning with FIDO Certification Level 1 requirements. It provides robust security features for authentication in identity and enterprise environments, complying with modern smart card and FIDO standards.",
+      "caveat": "No assurance of minimum security of SSPs (e.g., keys, bit strings) that are externally loaded, or of SSPs established with externally loaded SSPs",
+      "detail_url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5626",
+      "security_policy_pdf_url": "https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp5626.pdf",
+      "cached_at": "2026-12-24T10:16:53Z"
     }
   }
 }
